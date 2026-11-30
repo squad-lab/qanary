@@ -2,6 +2,20 @@
 
 <!-- version list -->
 
+## v0.13.2 (2026-11-30)
+
+### Bug Fixes
+
+- **ci**: Publish only the current version's release notes
+  ([`8d8d8c2`](https://gitlab.com/squad-lab/qanary/-/commit/8d8d8c2b94a1953c52a7ef6c5412c04449407dee))
+
+- **deps**: Require Qimchi-Connect 0.4.2
+  ([`ab8999a`](https://gitlab.com/squad-lab/qanary/-/commit/ab8999a9fce569a942b5b6ec001e929bf14d6dc6))
+
+- **measure**: Auto-select available ports for simultaneous measurements
+  ([`d37682d`](https://gitlab.com/squad-lab/qanary/-/commit/d37682d8b7a3485abe7fbc42f5c97b294fc9a429))
+
+
 ## v0.13.1 (2026-11-18)
 
 ### Bug Fixes
