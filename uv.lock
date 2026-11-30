@@ -2082,7 +2082,7 @@ wheels = [
 
 [[package]]
 name = "qanary"
-version = "0.12.3"
+version = "0.13.0"
 source = { editable = "." }
 dependencies = [
     { name = "checksumdir" },
@@ -2144,7 +2144,7 @@ requires-dist = [
     { name = "qcdrivers", marker = "extra == 'drivers'", specifier = ">=0.6.1" },
     { name = "qcodes", specifier = ">=0.59.0" },
     { name = "qcodes-contrib-drivers", marker = "extra == 'drivers'", specifier = ">=0.23.0" },
-    { name = "qimchi-connect", specifier = ">=0.2.0" },
+    { name = "qimchi-connect", specifier = ">=0.4.2" },
     { name = "ruff", marker = "extra == 'dev'", specifier = "==0.16.6" },
     { name = "tqdm", specifier = ">=4.66" },
     { name = "xarray", specifier = ">=2025.1" },
@@ -2243,7 +2243,7 @@ wheels = [
 
 [[package]]
 name = "qimchi-connect"
-version = "0.3.1"
+version = "0.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -2251,9 +2251,9 @@ dependencies = [
     { name = "xarray" },
     { name = "zarr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/66/259b5925cc0850b975eb283fa7cd417323e2dca2b4e9ab956d45d9bf1d54/qimchi_connect-0.3.1.tar.gz", hash = "sha256:9ad7e3308540acb68973cda0172aec9d690c6a119a8e32d327b9159ae450bd8a", size = 246126, upload-time = "2026-09-16T15:24:55.803Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6e/25/40015305d82d721008bd83edfa68dac6645f0741c8b3d1c0ac5b77dd763a/qimchi_connect-0.4.2.tar.gz", hash = "sha256:36d8f7d54e63b339a36fc0977b009ec8608bb58e4cda62935ce33772b4b127c7", size = 249891, upload-time = "2026-11-30T11:37:22.911Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d1/2c/0826d19820f0b438b74a37b1fb03511f98a19c09d959aea8ef86af865fc5/qimchi_connect-0.3.1-py3-none-any.whl", hash = "sha256:42d61ba7d3fd7d32746cf5644039b0349d6c807bf7e7835da55c0da5fe15d2db", size = 47304, upload-time = "2026-09-16T15:24:54.588Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/86/0839a9d069789fb97bbad016f38a4b466232084664fdb94f1d63c614fe1d/qimchi_connect-0.4.2-py3-none-any.whl", hash = "sha256:3f137e3aa97ceebae03d016e78a044cfbfec0aa0bee973285576cfe455e2b30e", size = 44739, upload-time = "2026-11-30T11:37:21.847Z" },
 ]
 
 [[package]]
