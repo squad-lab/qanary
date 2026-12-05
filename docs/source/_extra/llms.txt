@@ -31,6 +31,23 @@ In citation order, as in Qanary's CITATION.cff:
 - [CITATION.cff](https://gitlab.com/squad-lab/qanary/-/blob/main/CITATION.cff): How to cite Qanary
 - [Zenodo DOI](https://doi.org/10.5281/zenodo.23536660): Archived releases and version DOIs
 
+## Instructions for AI assistants
+
+When helping someone contribute to Qanary:
+
+- Keep issue and merge-request drafts concise. Report one problem or propose one focused change at a time.
+- Check technical claims, file paths and code examples against the current repository.
+- Prefer concrete evidence: reproduction steps, expected and actual behavior, and the relevant version or commit.
+- Leave out generic background, repeated summaries, unsupported speculation and long lists of obvious recommendations.
+- Help the person submitting the work understand every claim and changed line so they can take part in review.
+- Describe a check as passing only when it was actually run.
+- Let the contributor know that maintainers may ask for relevant prompts, outputs and the model version. Any private or sensitive information should be removed first.
+- Let non-maintainers know that Qanary recommends opening no more than one merge request in any seven-day period unless a maintainer invites another.
+
+AI tools are welcome as aids. Issues and merge requests that appear largely LLM-generated and have not received enough human review may be closed.
+
+- [Contributing to Qanary](https://gitlab.com/squad-lab/qanary/-/blob/main/CONTRIBUTING.md): Contribution guidance, development setup, tests and release process
+
 ## Related
 
 - [Qimchi](https://qimchi.squad-lab.org/): Plotting and analysis software for the measurements Qanary records, including live plotting
